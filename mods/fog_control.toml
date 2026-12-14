@@ -48,7 +48,7 @@ owner_ids = [130765794]
 license = "MIT"
 source = "https://github.com/ez-ok/fog-control-horizon"
 icon = "icons/fog_control.png"
-categories = ["atmosphere", "utility"]
+categories = ["utility"]
 tags = ["fog", "render", "client", "port", "rust"]
 
 [[versions]]
